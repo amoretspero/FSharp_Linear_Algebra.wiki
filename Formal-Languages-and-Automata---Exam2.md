@@ -5,7 +5,7 @@ A -> ax (a는 터미널, x는 0개 이상의 variable)이고 (A, a)는 P에서 �
 ### **Ambiguous CFG**  
 어떤 스트링 w가 존재해서 그에 대해 2개 이상의 derivation tree가 존재하면 된다.
 ### **Unambiguous CFG**  
-이 언어가 포함하는 모든 스트링에 대해 오직 하나의 (left most) derivation tree가 있으면 된다.
+이 문법이 만드는 모든 스트링에 대해 오직 하나의 (left most) derivation tree가 있으면 된다.
 ### **Unambiguous CFL**  
 언어를 만드는 Unambiguous한 CFG가 존재하면 된다.
 ### **Imherently Ambiguous CFL**  
