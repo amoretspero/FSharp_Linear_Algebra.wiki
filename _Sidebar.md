@@ -1,0 +1,3 @@
+- [Home](https://github.com/amoretspero/FSharp_Linear_Algebra/wiki)
+- [Why F#?](https://github.com/amoretspero/FSharp_Linear_Algebra/wiki/Why-F%23%3F)  
+- [Matrix](https://github.com/amoretspero/FSharp_Linear_Algebra/wiki/Matrix)    
