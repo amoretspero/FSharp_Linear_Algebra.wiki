@@ -1,3 +1,6 @@
 - [Home](https://github.com/amoretspero/FSharp_Linear_Algebra/wiki)
 - [Why F#?](https://github.com/amoretspero/FSharp_Linear_Algebra/wiki/Why-F%23%3F)  
-- [Matrix](https://github.com/amoretspero/FSharp_Linear_Algebra/wiki/Matrix)    
+- [Matrix](https://github.com/amoretspero/FSharp_Linear_Algebra/wiki/Matrix)  
+    - [Basic structure](https://github.com/amoretspero/FSharp_Linear_Algebra/wiki/Matrix---Basic-structure)  
+    - [Basic calculations](https://github.com/amoretspero/FSharp_Linear_Algebra/wiki/Matrix---Basic-calculations)  
+    - [Matrix decompositions](https://github.com/amoretspero/FSharp_Linear_Algebra/wiki/Matrix---Decompositions)  
